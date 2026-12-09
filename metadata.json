@@ -1,0 +1,6 @@
+{
+  "name": "Jewel Ishq",
+  "description": "Jewel Ishq — Luxury Indian bridal, wedding, and contemporary occasion-wear jewellery destination at Natraj Market, Malad West, Mumbai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
